@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "sporotricose-app",
+    "slug": "sporotricose-app",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "platforms": ["ios", "android"],
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "experiments": {
+      "tsconfigPaths": false
+    }
+  }
+}
