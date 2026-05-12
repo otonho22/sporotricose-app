@@ -1,1 +1,4 @@
 node_modules
+
+# Firebase credentials - nunca commitar
+src/firebase/config.js
